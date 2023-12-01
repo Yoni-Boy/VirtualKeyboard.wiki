@@ -13,3 +13,5 @@ And in the .ts file We need to declare the method:
 **`} `**
 
 The value is the text input value.
+
+* Key Actions list
