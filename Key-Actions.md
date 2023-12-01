@@ -8,9 +8,8 @@ We need to declare the accept event  (trigger when we clicked on 'accept') on th
 `<lib-VirtualKeyboard [language]="'en'"  [acceptCallBack]="accept"></lib-VirtualKeyboard>`
 And in the .ts file We need to declare the method:
 
-`  public accept(value: string){
-    alert('accept:' + value);
-    
-  } `
+public accept(value: string){  
+  alert('accept:' + value);
+} 
 
 The value is the text input value.
