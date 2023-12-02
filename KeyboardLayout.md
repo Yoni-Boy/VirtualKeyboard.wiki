@@ -1,5 +1,5 @@
 This interface declare the keyboard layout language pattern.
-## KeyboardLayout declaration: 
+## KeyboardLayout declaration 
 * lang: string // ISO-639 name, 
   For example:
 ![image](https://github.com/Yoni-Boy/VirtualKeyboard/assets/64401009/590d2684-106b-44a9-9d4c-a155ca396b39)
