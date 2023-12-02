@@ -29,6 +29,6 @@ This interface declare the keyboard layout language pattern.
 
 
 
-* ## getKeyboardLayout is a method that get the ISO-639 language name and return the **KeyboardLayout **
+* ## getKeyboardLayout is a method that get the ISO-639 language name and return the KeyboardLayout 
 
 
