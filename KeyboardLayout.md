@@ -1,0 +1,28 @@
+This interface declare the keyboard layout language pattern.
+## KeyboardLayout declaration: 
+* lang: string // ISO-639 name, 
+  For example:
+![image](https://github.com/Yoni-Boy/VirtualKeyboard/assets/64401009/590d2684-106b-44a9-9d4c-a155ca396b39)
+  
+  lang: "en" for English U.S 
+* name: string --> the name of the language, For example:
+  name: "English U.S"
+
+* default: string[] // the default keyboard keys, For example:
+
+default: [
+    "` 1 2 3 4 5 6 7 8 9 0 - = {bksp}",
+    "{tab} q w e r t y u i o p [ ] \\",
+    "{lock} a s d f g h j k l ; ' {enter}",
+    "{shift} z x c v b n m , . / {shift}",
+    "{accept} .com @ {space}"
+  ]
+
+* shift: string[] // the keyboard keys when We press on 'Shift' key. 
+
+* alt: string[] // the keyboard keys when We press on 'Alt' key.
+
+* getDefaultDiplay(): { [button: string]: string } //The keyboards contain couple of special keys like: {bksp},{tab},{accept},{shift},{enter}, ...
+  The common denominator of these keyboard keys is that they do not have characters displayed on the input text element, these characters are supposed to  
+  perform some kind of event, therefore these characters are marked by '{ }', For each kind of keyboard key We need to display them on keyboard, For  
+  example for '{accept}' key we can declare him as "Submit", This function contains a list of mapping characters for all special characters.
