@@ -10,7 +10,7 @@ This interface declare the keyboard layout language pattern.
 
 * default: string[] // the default keyboard keys, For example:
 
-default: [
+  default: [
     "` 1 2 3 4 5 6 7 8 9 0 - = {bksp}",
     "{tab} q w e r t y u i o p [ ] \\",
     "{lock} a s d f g h j k l ; ' {enter}",
@@ -26,3 +26,9 @@ default: [
   The common denominator of these keyboard keys is that they do not have characters displayed on the input text element, these characters are supposed to  
   perform some kind of event, therefore these characters are marked by '{ }', For each kind of keyboard key We need to display them on keyboard, For  
   example for '{accept}' key we can declare him as "Submit", This function contains a list of mapping characters for all special characters.
+
+
+
+* ## getKeyboardLayout is a method that get the ISO-639 language name and return the **KeyboardLayout **
+
+
