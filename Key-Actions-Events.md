@@ -1,7 +1,7 @@
 The all key actions declare on 'interfaces\key-actions.ts'
  
 
-1. ## **Validate:**
+1. ## **Validate**
     
     validate: ((args: string) => boolean) | undefined;
     **args **is the input text value.
@@ -16,7 +16,7 @@ The all key actions declare on 'interfaces\key-actions.ts'
     `else`
       `return false;`
 
-2. ## **Accept:**
+2. ## **Accept**
 
     accept: ((args: string) => boolean | void) | undefined;
     **args **is the input text value.     
