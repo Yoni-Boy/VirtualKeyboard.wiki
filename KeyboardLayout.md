@@ -31,12 +31,16 @@ This interface declare the keyboard layout language pattern.
 
 * getKeyboardLayout is a method that get the ISO-639 language name and return the KeyboardLayout 
 
-### Custom Keyboard layout installations
+1. ### Custom Keyboard layout installations
 You can declare your own custom keyboard layout by define lib-VirtualKeyboard attributes parameters 
-1. <lib-VirtualKeyboard [keyboardLayout]=custom_keyboard_layout></lib-VirtualKeyboard>
+<lib-VirtualKeyboard [keyboardLayout]=custom_keyboard_layout></lib-VirtualKeyboard>
 In the HTML file
 ![image](https://github.com/Yoni-Boy/VirtualKeyboard/assets/64401009/4344e47f-83c9-4826-8208-200b1418a9eb)
   
 In the .ts file
 ![image](https://github.com/Yoni-Boy/VirtualKeyboard/assets/64401009/22827298-2c86-4447-baaf-3b058c19e66f)
 
+2. ###Default keyboard layouts  
+You can declare your keyboard layout by [language]="'en'" attribute with supply ISO-639 name
+<lib-VirtualKeyboard [language]="'en'"></lib-VirtualKeyboard>
+   
