@@ -40,7 +40,7 @@ In the HTML file
 In the .ts file
 ![image](https://github.com/Yoni-Boy/VirtualKeyboard/assets/64401009/22827298-2c86-4447-baaf-3b058c19e66f)
 
-2. ###Default keyboard layouts  
+2. ### Default keyboard layouts  
 You can declare your keyboard layout by [language]="'en'" attribute with supply ISO-639 name
 <lib-VirtualKeyboard [language]="'en'"></lib-VirtualKeyboard>
    
