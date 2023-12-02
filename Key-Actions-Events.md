@@ -16,7 +16,7 @@ The all key actions declare on 'interfaces\key-actions.ts'
     `else`
       `return false;`
 
-1. ## **Accept:**
+2. ## **Accept:**
 
     accept: ((args: string) => boolean | void) | undefined;
     **args **is the input text value.     
