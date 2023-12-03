@@ -43,4 +43,25 @@ In the .ts file
 2. ### Default keyboard layouts  
 You can declare your keyboard layout by [language]="'en'" attribute with supply ISO-639 name
 <lib-VirtualKeyboard [language]="'en'"></lib-VirtualKeyboard>
-   
+
+!! right know there is a lot of language keyboards that missing.
+
+3. Installation new ISO-639
+* Create new language file at 'virtual-keyboard\src\lib\interfaces\keyboards-layout' in the same pattern like our existence 
+  language. 
+  for example let create 'emoticons' keyboard
+
+![image](https://github.com/Yoni-Boy/VirtualKeyboard/assets/64401009/84a103cd-6cfe-4a1b-8ee6-78cf85a92172)
+
+* After We create the keyboard layout language file, We need to update the:
+  virtual-keyboard\src\lib\interfaces\keyboards-layout\keyboard-layout.ts file by import the new file,
+
+![image](https://github.com/Yoni-Boy/VirtualKeyboard/assets/64401009/39ce31a7-c3bd-4bb0-b386-585acaad394f)
+ 
+ And update the language mapping list 
+
+![image](https://github.com/Yoni-Boy/VirtualKeyboard/assets/64401009/d24256e3-2aad-428d-b3e2-e4c313b18fbc)
+
+  
+
+  
