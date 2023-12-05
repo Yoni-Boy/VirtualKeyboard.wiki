@@ -62,6 +62,14 @@ You can declare your keyboard layout by [language]="'en'" attribute with supply 
 
 ![image](https://github.com/Yoni-Boy/VirtualKeyboard/assets/64401009/d24256e3-2aad-428d-b3e2-e4c313b18fbc)
 
-  
+Used with the new keyboard layout by adding him in the HTML file:
+
+<p>emoticons virtual keyboard</p>
+<lib-VirtualKeyboard [language]="'emo'"></lib-VirtualKeyboard>
+
+
+The preview:
+![image](https://github.com/Yoni-Boy/VirtualKeyboard/assets/64401009/e7205426-46a5-47ff-b571-670e6b6a63d6)
+
 
   
