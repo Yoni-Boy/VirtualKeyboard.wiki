@@ -45,7 +45,8 @@ You can declare your keyboard layout by [language]="'en'" attribute with supply 
 <lib-VirtualKeyboard [language]="'en'"></lib-VirtualKeyboard>
 
 !! right know there is a lot of language keyboards that missing.
-### 3. Installation new ISO-639
+
+3. ### Installation new ISO-639
 * Create new language file at 'virtual-keyboard\src\lib\interfaces\keyboards-layout' in the same pattern like our existence 
   language. 
   for example let create 'emoticons' keyboard
