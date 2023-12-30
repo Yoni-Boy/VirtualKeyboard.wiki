@@ -30,12 +30,12 @@ In the future we will add multiple of new key events list
     When We click on 'accept' button on the virtual keyboard, We will update the input text only if the validate return 'true',
     With this method the user can define witch validate do when we click 'accept'.
     For example if We wont to contain in the text filed only number content, We can declare the validation method like this:
-
-```    if (!isNaN(parseFloat(String(value))) && isFinite(Number(value)))
+```
+    if (!isNaN(parseFloat(String(value))) && isFinite(Number(value)))
       return true;
     else
-      return false;```
-
+      return false;
+```
 2. ## **Accept**
 
     ```accept: ((args: string) => boolean | void) | undefined;```
